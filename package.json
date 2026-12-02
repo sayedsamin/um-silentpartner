@@ -11,7 +11,7 @@
     "verify": "npm run typecheck"
   },
   "dependencies": {
-    "@config-plugins/react-native-webrtc": "^13.0.0",
+    "@config-plugins/react-native-webrtc": "^15.0.1",
     "@embrace-io/react-native": "^6.4.0",
     "@embrace-io/react-native-tracer-provider": "^6.4.0",
     "@expo/vector-icons": "^15.0.3",
@@ -22,7 +22,7 @@
     "@react-native-firebase/auth": "^23.8.6",
     "@react-native-firebase/firestore": "^23.8.6",
     "@siteed/expo-audio-studio": "^2.18.4",
-    "expo": "~54.0.33",
+    "expo": "~57.0.12",
     "expo-audio": "~1.1.1",
     "expo-build-properties": "~1.0.10",
     "expo-camera": "~17.0.10",
